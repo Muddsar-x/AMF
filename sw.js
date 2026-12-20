@@ -2,7 +2,7 @@
    Network-first for the page (so menu/price updates show immediately),
    cache fallback when offline. Only same-origin GET requests are handled;
    Firebase / live-update / admin requests are never touched. */
-const CACHE = "amf-pwa-v4";
+const CACHE = "amf-pwa-v5";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
